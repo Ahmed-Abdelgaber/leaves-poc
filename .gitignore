@@ -1,0 +1,82 @@
+# ---- Python basics ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Caches & tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.coverage
+coverage.xml
+htmlcov/
+.cache/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Pyenv
+.python-version
+
+# Direnv
+.envrc
+
+# Environment files & secrets (even if you don’t use them now)
+.env
+.env.*
+*.secret
+*.key
+
+# Logs & temp
+*.log
+*.pid
+*.swp
+*.swo
+*~
+tmp/
+logs/
+
+# Docker / Compose (local overrides & volumes)
+docker-compose.override.yml
+*.local.yml
+*.override.yml
+
+# OpenSearch data (if you ever persist locally)
+opensearch-data/
+
+# Camunda Modeler backups (keep real BPMN files)
+*.bpmn.bak
+*.bpmn.backup
+*.dmn.bak
+*.dmn.backup
+
+# Node stuff (just in case)
+node_modules/
+
+# PEP 582
+__pypackages__/
